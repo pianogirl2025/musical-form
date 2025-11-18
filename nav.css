@@ -1,0 +1,116 @@
+/* ---------- Navigation Bar ---------- */
+.main-nav {
+  background: #3a3a5f; /* match header/footer bg */
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif; /* same font */
+}
+
+/* Nav menu list */
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Nav list items */
+.main-nav li {
+  position: relative;
+  margin: 0 1rem;
+}
+
+/* Links */
+.main-nav a {
+  color: #e6e6ff; /* soft white */
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  display: inline-block;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 4px;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+  background-color: #50507a; /* slightly lighter shade */
+  color: white;
+  outline: none;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  background-color: #3a3a5f; /* same as nav bg */
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  flex-direction: column;
+  padding: 0.5rem 0;
+  z-index: 1000;
+}
+
+/* Show dropdown when open */
+.dropdown.open .dropdown-menu {
+  display: flex;
+}
+
+/* Dropdown items */
+.dropdown-menu li {
+  width: 100%;
+  margin: 0;
+}
+
+.dropdown-menu a {
+  padding: 0.5rem 1.2rem;
+  color: #e6e6ff;
+  font-weight: normal;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus {
+  background-color: #50507a;
+  color: white;
+}
+
+/* Responsive nav (mobile) */
+@media (max-width: 768px) {
+  .main-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .main-nav li {
+    margin: 0;
+  }
+
+  .main-nav a {
+    padding: 1rem;
+    border-bottom: 1px solid #50507a;
+  }
+
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    border-radius: 0;
+    width: 100%;
+    display: none;
+  }
+
+  .dropdown.open .dropdown-menu {
+    display: flex;
+  }
+
+  .dropdown-menu a {
+    padding-left: 2rem;
+    background-color: #2e2e4f; /* darker for mobile dropdown */
+  }
+}

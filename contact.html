@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Me | Amy Aguirre</title>
+
+  <link rel="stylesheet" media="screen" href="css/style.css">
+  <link rel="stylesheet" media="print" href="css/print.css">
+  <link rel="stylesheet" media="screen" href="css/contact.css">
+  <script src="include.js" defer></script>
+</head>
+
+<body>
+
+  <div w3-include-html="header.html"></div>
+  <div w3-include-html="nav.html"></div>
+
+  <main class="contact-container fade-in">
+    <h2>Contact Me</h2>
+    <p>If you’d like to get in touch, please fill out the form below. I’ll respond as soon as possible.</p>
+
+    <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+      <fieldset>
+        <legend>Contact Information</legend>
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <div class="form-buttons">
+          <input type="submit" value="Send Message">
+          <input type="reset" value="Reset">
+        </div>
+      </fieldset>
+    </form>
+  </main>
+
+  <div w3-include-html="footer.html"></div>
+
+  <script src="include.js?v=2" defer></script>
+</body>
+</html>

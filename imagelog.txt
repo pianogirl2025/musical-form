@@ -1,0 +1,14 @@
+Image 1
+Filename: image1.jpg
+Source/URL: Personal screenshot
+License: Used with permission of author (self)
+
+Image 2
+Filename: image2.jpg
+Source/URL: Personal screenshot
+License: Used with permission of author (self)
+
+Image 3
+Filename: image3.jpg
+Source/URL: Personal screenshot
+License: Used with permission of author (self)

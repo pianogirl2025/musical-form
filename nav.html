@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Test Nav</title>
+  <link rel="stylesheet" href="css/nav.css" />
+</head>
+<body>
+<nav class="main-nav">
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Background</a></li>
+    <li><a href="#">Analysis</a></li>
+    <li><a href="#">Media</a></li>
+    <li class="dropdown">
+      <a href="#">About Me ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="#">Accessibility</a></li>
+        <li><a href="#">Copyright</a></li>
+        <li><a href="#">Contact Me</a></li>
+        <li><a href="#">Sources</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<script>
+  const dropdown = document.querySelector('.dropdown');
+  dropdown.querySelector('a').addEventListener('click', e => {
+    e.preventDefault();
+    dropdown.classList.toggle('open');
+  });
+</script>
+</body>
+</html>

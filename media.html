@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Media | Amy Aguirre</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/media.css" />
+
+  <!-- JS (defer ensures it loads after HTML is parsed) -->
+  <script src="include.js" defer></script>
+</head>
+<body>
+
+  <!-- Include Header and Navigation -->
+  <div w3-include-html="header.html"></div>
+  <div w3-include-html="nav.html"></div>
+
+  <main class="media-page">
+    <h1>Media</h1>
+    <p>
+      This page features selected audio and video examples related to 
+      Manuel de Falla, Élisabeth Jacquet de La Guerre, and Robert Schumann.
+    </p>
+
+    <!-- Manuel de Falla -->
+    <section class="media-section">
+      <h2>Manuel de Falla – Harpsichord Concerto</h2>
+      <div class="responsive-video">
+        <iframe 
+          src="https://www.youtube.com/embed/6UBTlXfUsSk?si=nvOr3JliUOjYKZ9b"
+          title="Manuel de Falla Harpsichord Concerto"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="caption">
+        Performance of Manuel de Falla’s <em>Harpsichord Concerto</em>, demonstrating his neoclassical, rhythmically driven style.
+      </p>
+    </section>
+
+    <!-- Élisabeth Jacquet de La Guerre -->
+    <section class="media-section">
+      <h2>Élisabeth Jacquet de La Guerre – Prelude in G Minor</h2>
+      <div class="responsive-video">
+        <iframe 
+          src="https://www.youtube.com/embed/H_ws-8nEvdA?si=j7XD3QywKThQB9Ti"
+          title="Élisabeth Jacquet de La Guerre Prelude in G Minor"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="caption">
+        A performance of Jacquet de La Guerre’s <em>Harpsichord Suite No. 2 in G Minor, I. Prelude</em>, showcasing her expressive Baroque style.
+      </p>
+    </section>
+
+    <!-- Robert Schumann -->
+    <section class="media-section">
+      <h2>Robert Schumann – Pierrot</h2>
+      <div class="responsive-video">
+        <iframe 
+          src="https://www.youtube.com/embed/RUg2PJK-2a8?si=ig3fOHXF2Ih8bbct"
+          title="Robert Schumann – Pierrot"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="caption">
+        A video of Schumann’s <em>Pierrot</em>, depicting the poetic melancholy of the commedia dell’arte clown.
+      </p>
+    </section>
+  </main>
+
+  <!-- Include Footer -->
+  <div w3-include-html="footer.html"></div>
+
+</body>
+</html>

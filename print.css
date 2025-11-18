@@ -1,0 +1,46 @@
+body {
+  font-family: Georgia, serif;
+  color: black;
+  background: white;
+  margin: 0;
+  padding: 0;
+}
+
+header, nav, footer, aside {
+  display: none;
+}
+
+main {
+  width: 100%;
+  font-size: 12pt;
+  line-height: 1.4;
+}
+
+a::after {
+  content: " (" attr(href) ")";
+  font-size: 0.9em;
+}
+
+/* Avoid breaking inside sections and articles */
+section, article {
+  page-break-inside: avoid;
+  page-break-after: auto;
+}
+
+/* Remove backgrounds and colors for print */
+* {
+  background: none !important;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Ensure images scale */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Set page margins */
+@page {
+  margin: 1in;
+}
